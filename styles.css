@@ -1,0 +1,155 @@
+.container-header{
+    display: flex;
+    background-color: blueviolet;
+    flex-direction: row;
+    height: 50px;
+    border-radius: 10px;
+    
+}
+.container-logo{
+    display: flex;
+    flex-direction: row;
+    width: 20%;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.container-menu{
+    display: flex;
+    width: 80%;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items:center;
+    gap: 15px;
+    margin-right: 15px;
+
+}
+.container-hero{
+    display: flex;
+    flex-direction: row;
+    height: 300px;
+}
+.container-izq{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+    width: 50%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+#logo{
+    height: 30px;
+
+}
+.item-1{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+}
+.item-2{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.container-cafe{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    
+}
+#cafe2{
+    height: 250px;
+    width: 60%;
+    border-radius: 20px;
+}
+button{
+    height: 30px;
+}
+#menu{
+    background-color: blueviolet;
+    border-radius: 8px;
+    color: white;
+    width: 100px;
+}
+#contact{
+    color: blueviolet;
+    border: 1px solid blueviolet;
+    background-color: white;
+    border-radius: 8px;
+    width: 130px;
+}
+#morado{
+    color: blueviolet;
+}
+.container-beneficios{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: #e2cbf6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    height: 100px;
+    gap: 30px;
+}
+.item-3{
+    display: flex;
+    flex-direction: row;
+    width: 20%;
+}
+#destacados{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.imagenes{
+    box-sizing: border-box;
+    height: 100px;
+    width: 100%;
+}
+.container-products{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 200px;
+}
+.item-4{
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+    width: 200px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+}
+.container-footer{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: black;
+    height: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    width: 100%;
+    border-radius: 20px;
+}
+.logos{
+    box-sizing: border-box;
+    height: 70px;
+    margin: 10px;
+}
+.redes{
+    display: flex;
+    gap: 20px;
+}
+.sociales{
+    box-sizing: border-box;
+    height: 25px;
+
+}
+#corazon{
+    height: 20px;
+}
